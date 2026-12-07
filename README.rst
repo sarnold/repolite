@@ -429,11 +429,11 @@ specifications.
     :target: https://github.com/sarnold/repolite/blob/master/LICENSE
     :alt: License (static)
 
-.. |tag| image:: https://img.shields.io/github/v/tag/sarnold/repolite?color=green&include_prereleases&label=latest%20release
+.. |tag| image:: https://img.shields.io/github/v/tag/sarnold/repolite?cacheSeconds=360
     :target: https://github.com/sarnold/repolite/releases
     :alt: GitHub tag
 
-.. |python| image:: https://img.shields.io/badge/python-3.6+-blue.svg
+.. |python| image:: https://img.shields.io/badge/python-3.9+-blue.svg
     :target: https://www.python.org/downloads/
     :alt: Python
 
