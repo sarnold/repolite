@@ -20,8 +20,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-22.04, macos-latest, windows-latest]
-        python-version: ['3.9', '3.10', '3.11', '3.12', '3.13']
+        os: [ubuntu-24.04, macos-latest, windows-latest]
+        python-version: ['3.9', '3.10', '3.11', '3.12', '3.13', '3.14']
 
     steps:
     - name: Set git crlf/eol
@@ -48,7 +48,7 @@ jobs:
         tox -e build,check
 
     - name: Upload artifacts
-      if: matrix.python-version == 3.9 && runner.os == 'Linux'
+      if: matrix.python-version == 3.10 && runner.os == 'Linux'
       uses: actions/upload-artifact@v4
       with:
         name: packages
@@ -57,7 +57,7 @@ jobs:
   create_release:
     name: Create Release
     needs: [wheels]
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
 
