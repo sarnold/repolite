@@ -15,16 +15,12 @@ import logging
 import os
 import subprocess as sp
 import sys
+from importlib.metadata import version
 from pathlib import Path
 from shlex import split
 from shutil import which
 
 from munch import Munch
-
-if sys.version_info < (3, 8):
-    from importlib_metadata import version
-else:
-    from importlib.metadata import version
 
 if sys.version_info < (3, 10):
     import importlib_resources
